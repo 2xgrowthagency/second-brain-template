@@ -1,0 +1,8 @@
+.DS_Store
+.obsidian/workspace*.json
+.obsidian/plugins/
+.claude/settings.local.json
+.brain-config
+*.bak
+.env
+.nightly.log
