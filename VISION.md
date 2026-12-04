@@ -18,7 +18,8 @@ Optional tools and views must leave the notes understandable without a specific 
 The personal brain and separate Meeting Corpus live in private repositories under the teammate's own account.
 The brain holds curated summaries, decisions, and action items, with pointers to eligible sources when useful.
 The corpus holds transcripts for meetings the teammate was invited to and has permission to retain.
-Each pointer preserves source access and allows the reader to go deeper when needed.
+Each permitted pointer preserves source access and allows the reader to go deeper when needed.
+Authorize broader context reads for a dedicated context role and give focused workers only what their assignment needs.
 HR and 1:1 material stays private, and raw transcripts stay outside the brain and away from company-wide storage.
 
 ## Make setup verifiable
