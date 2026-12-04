@@ -40,15 +40,20 @@ Each location answers a different question:
 
 ## From personal brain to company brain
 
-Start with your own copy of this template. When your notes are useful to the team, share the durable parts (SOPs, client overviews, knowledge) in the shared company brain repo in your GitHub organization. Rules of thumb:
+Start with a private copy of this template under your personal GitHub account. When your notes are useful to the team, share cleared, durable material in the shared company brain in your GitHub organization.
 
-- Personal drafts, 1:1 notes, and your profile stay in your own brain.
-- SOPs, client overviews, and evergreen knowledge move to the company brain via a pull request.
-- Never share credentials or private personal data in either.
+- Personal drafts, HR and 1:1 notes, and your profile stay private.
+- SOPs, client overviews, durable decisions, and evergreen knowledge go to the company brain via a pull request after a privacy review.
+- Authorized meeting transcripts stay in a separate, private personal Meeting Corpus. Keep credentials and private personal data out of brain notes.
+
+## Source setup
+
+- [Meeting Corpus and Fathom](meeting-corpus-and-fathom.md) explains where transcripts, summaries, and recording links go.
+- [Bookmarks, newsletters, and research](research-source-setup.md) explains capture, recurring reads, and how to turn a collection of links into a dated investigation.
 
 ## Maintenance rhythm
 
-- Nightly (optional cron): file the inbox, refresh indexes, commit and push. See `CRON.md`.
+- Nightly (optional): file notes already in the inbox and refresh their indexes. See the [nightly librarian](../CRON.md) for private setup, verification, and delivery.
 - Weekly: skim the inbox, fix broken links, update the relevant hub.
 - Monthly: archive finished plans to `plans/archive/`.
 
