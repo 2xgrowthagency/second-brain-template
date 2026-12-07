@@ -2,6 +2,8 @@
 
 A ready-to-use second brain: a folder of plain Markdown notes that you, Obsidian, and your AI agent all share. Git keeps the history.
 
+The [draft vision](STRATEGY.md#vision) describes what the template owns and how to evaluate changes.
+
 ## The company brain idea
 
 1. **Personal second brain.** Keep your notes, meeting summaries, ideas, and profile in a private copy under your own GitHub account. Keep authorized source transcripts in a separate private [Meeting Corpus](docs/meeting-corpus-and-fathom.md).
