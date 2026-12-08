@@ -9,6 +9,9 @@ updated: "{{date}}"
 
 # {{title}}
 
+## Summary
+
+
 ## Decisions
 
 
@@ -18,6 +21,12 @@ updated: "{{date}}"
 
 ## Notes
 
+
+## Source
+
+- Recording ID:
+- Recording link:
+- Meeting Corpus path (relative to your separate corpus):
 
 ## Related
 

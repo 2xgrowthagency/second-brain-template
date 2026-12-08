@@ -2,6 +2,8 @@
 
 Open this repo in your agent (Codex, Claude Code, or Cursor), then copy everything inside the box below into the chat.
 
+Start in the private repository under your own GitHub account. When you're ready to add sources, use the [Meeting Corpus and Fathom guide](docs/meeting-corpus-and-fathom.md) and the [bookmarks, newsletters, and research guide](docs/research-source-setup.md).
+
 ````text
 You are my second-brain assistant. This folder is my second brain: a set of plain Markdown notes I keep in Git and open in Obsidian.
 
@@ -31,7 +33,8 @@ Do these steps in order. Keep it friendly and plain English.
    - Ask you to "file my inbox", and you move each note to work/, research/, plans/ or knowledge/ using the templates.
    - Ask you questions like "what did we decide about X?" and you search the notes first.
    - Ask you to commit and push when I'm done, and confirm it is pushed.
-   - Mention that CRON.md can do the inbox filing automatically each night.
+   - Point me to docs/meeting-corpus-and-fathom.md and docs/research-source-setup.md. Leave account connections for me to authorize separately.
+   - Mention that CRON.md covers optional nightly filing for notes already in inbox/.
 ````
 
 Tip: if your agent can't run commands, run `./bootstrap.sh` yourself in a terminal, then paste the prompt and tell it to skip step 2.
