@@ -6,6 +6,8 @@ status: active
 
 # Bookmarks, newsletters, and research setup
 
+This guide describes manual steps and possible integrations; no automated source hookup is included or verified in this release.
+
 Connect one source at a time to your private personal second brain. Use one synthetic or authorized item to verify the destination before broadening the read. An approved connector is optional for each source. Keep tokens and session state in the connector's credential store and keep raw exports, import state, and logs outside the vault.
 
 ## X bookmarks
@@ -38,7 +40,7 @@ Connect one source at a time to your private personal second brain. Use one synt
 
 1. Pick the question your research should answer. Send untriaged links to `inbox/`. For an investigation, copy the [research note template](../templates/research-note.md) into `research/YYYY-MM-DD-subject.md` using the date you recorded the research.
 2. Add the bottom line, findings, uncertainty, and sources. For each source, include its title, original link or authorized pointer, and the relevant date. Explain which claim the source supports. For example, a draft named `2000-01-01-example-reading.md` could link to `https://example.invalid/research/example-001` and carry `status: example`.
-3. Search by question and canonical source before creating a note. Add updated findings to the existing investigation when it answers the same question. Date any changed conclusion and keep the prior finding. Use a new dated note for a different question. Clear private or restricted source details before promoting durable findings to the company brain by PR.
+3. Search by question and canonical source before creating a note. Add updated findings to the existing investigation when it answers the same question. Date any changed conclusion and keep the prior finding. Use a new dated note for a different question. Keep private or restricted source details within their intended access scope.
 
 **Verify locally.** Create the synthetic dated note, add the same source twice, and keep a single source entry. Run `python3 scripts/check_links.py` for vault links. Check the source pointer separately because the command checks internal links. If a source is missing or inaccessible, mark the limitation and leave the claim tentative until you have evidence.
 

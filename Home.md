@@ -9,7 +9,7 @@ updated: 2000-01-01
 
 # {{YOUR_NAME}}'s Second Brain
 
-The readable layer for {{COMPANY}} work: company context, research, plans, reusable knowledge, and working notes.
+A personal, readable home for your research, plans, reusable knowledge, and working notes.
 
 ## Start here
 

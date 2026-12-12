@@ -15,7 +15,7 @@ A second brain is a folder of plain Markdown notes that you and your AI agents b
 
 | Root | Purpose | Naming default |
 |---|---|---|
-| `work/` | Company operations: clients, people, meetings, SOPs, ideas | Clear entity names; meetings are date-first |
+| `work/` | Personal working notes: clients, people, meetings, SOPs, ideas | Clear entity names; meetings are date-first |
 | `research/` | Time-bound investigations with evidence | `YYYY-MM-DD-subject.md` |
 | `plans/` | Proposed changes and builds | Project folder, then dated plan |
 | `knowledge/` | Evergreen, reusable ideas | Stable title-first slug |
@@ -35,16 +35,12 @@ Each location answers a different question:
 
 - `research/`: what did we learn, from what evidence, and when?
 - `plans/`: what should we do?
-- `work/`: what is true about our company, clients, people, and ongoing work?
+- `work/`: what is useful to remember about my work, people, and ongoing projects?
 - `knowledge/`: what idea should we be able to reuse later?
 
-## From personal brain to company brain
+## Keep your copy personal
 
-Start with a private copy of this template under your personal GitHub account. When your notes are useful to the team, share cleared, durable material in the shared company brain in your GitHub organization.
-
-- Personal drafts, HR and 1:1 notes, and your profile stay private.
-- SOPs, client overviews, durable decisions, and evergreen knowledge go to the company brain via a pull request after a privacy review.
-- Authorized meeting transcripts stay in a separate, private personal Meeting Corpus. Keep credentials and private personal data out of brain notes.
+Create a private copy under your own account. Keep credentials and private personal data out of notes. Authorized raw meeting transcripts belong in a separate private Meeting Corpus, never in the vault.
 
 ## Source setup
 
