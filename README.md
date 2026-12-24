@@ -1,41 +1,19 @@
 # Second Brain Template
 
-A ready-to-use second brain: a folder of plain Markdown notes that you, Obsidian, and your AI agent all share. Git keeps the history.
+A personal knowledge base made of Markdown files, readable in Obsidian, Git, and by your chosen agent. Keep your personal copy private. Source guides describe manual and potential integrations; automated source hookups are not included or verified in this release.
 
-The [draft vision](STRATEGY.md#vision) describes what the template owns and how to evaluate changes.
+## Get started
 
-## The company brain idea
+You need Git, Python 3, Bash, a GitHub account, and optionally Obsidian or a coding agent.
 
-1. **Personal second brain.** Keep your notes, meeting summaries, ideas, and profile in a private copy under your own GitHub account. Keep authorized source transcripts in a separate private [Meeting Corpus](docs/meeting-corpus-and-fathom.md).
-2. **Shared company brain.** Promote cleared, durable material (SOPs, client overviews, decisions, and evergreen knowledge) by pull request into the shared company brain. New teammates and their agents read it to get up to speed.
-
-Agents are good at this because it is all text. They can read the rules in `AGENTS.md`, file notes, fix links, and answer questions from your own words.
-
-## Quickstart
-
-1. Click **Use this template** on GitHub, select your personal account as the owner, and choose **Private**. Clone that copy.
-2. Open the folder in your agent (Codex, Claude Code, Cursor) and optionally in Obsidian ("Open folder as vault").
-3. Run `./bootstrap.sh` (it asks for your name and company), or just paste [START-PROMPT.md](START-PROMPT.md) into your agent. It runs the bootstrap and interviews you for your profile.
-4. Set up [Fathom and your Meeting Corpus](docs/meeting-corpus-and-fathom.md) or [bookmarks, newsletters, and research](docs/research-source-setup.md) one source at a time.
-5. If you want the inbox filed automatically, see the [optional nightly librarian](CRON.md).
+1. On GitHub, choose **Use this template**, select your personal account, and create a **private** repository. Clone your new repository and open its folder in a terminal.
+2. Run `./bootstrap.sh` and answer the prompts. Alternatively, give [START-PROMPT.md](START-PROMPT.md) to your agent for guided onboarding. Review changes before committing; push only when you choose.
+3. Open the folder as an Obsidian vault if you like. Start with [Home.md](Home.md), and use `inbox/` to capture notes.
+4. Optionally follow the separate [Meeting Corpus guide](docs/meeting-corpus-and-fathom.md) or [research source guide](docs/research-source-setup.md). Raw transcripts belong outside this vault in a separate private corpus. The guides are not runnable integrations.
+5. Optionally configure the [librarian prompt and schedule](CRON.md) in your private copy. Both are off by default; the template workflow is manual only. A personal vision is optional, not a setup requirement.
 
 ## What's inside
 
-| Path | What it's for |
-|---|---|
-| `AGENTS.md` | The rules your agent follows (`CLAUDE.md` just points to it) |
-| `Home.md` | The front door of the vault |
-| `inbox/` | Quick capture |
-| `work/` | Clients, people, meetings, SOPs, ideas |
-| `research/` `plans/` `knowledge/` | Evidence, proposals, evergreen ideas |
-| `profile/` | Your profile note |
-| `templates/` | Note templates |
-| `scripts/` `tests/` | Link check and structure check |
-| `bootstrap.sh` | One-time (re-runnable) setup |
-| `.github/workflows/` | Nightly librarian, off by default |
+`Home.md` is the entry point; `work/`, `research/`, `plans/`, `knowledge/`, `profile/`, and `inbox/` hold your notes. `templates/` provides note starters. `AGENTS.md` gives agents the filing rules; `scripts/` and `tests/` check the vault. Examples marked `status: example` are synthetic.
 
-The example notes (anything marked `status: example`) are fake. Delete them when you have real ones.
-
-## Keep it safe
-
-No passwords, API keys, client phone numbers, or financial account details in notes. When in doubt, leave it out.
+Keep credentials, raw exports, transcripts, and private personal details out of notes. Review [security guidance](SECURITY.md) before sharing. The [draft vision](STRATEGY.md#vision) describes the template's direction. See [contributing](CONTRIBUTING.md), [license](LICENSE), and [third-party notice](NOTICE.md).

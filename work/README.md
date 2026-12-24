@@ -7,7 +7,7 @@ updated: 2000-01-01
 
 # Work
 
-The operating record for {{COMPANY}}. If a note is about a client, teammate, meeting, SOP or company idea, it lives here.
+Your personal working notes. If a note is about a client, teammate, meeting, SOP or work idea, it lives here.
 
 ## Areas
 
