@@ -9,7 +9,10 @@ import sys
 from pathlib import Path
 from urllib.parse import unquote
 
-MD_LINK = re.compile(r"(?<!!)\[[^\]\n]+\]\(([^)\n]+)\)")
+# Angle brackets can enclose spaces and parentheses. Leave any title out.
+MD_LINK = re.compile(
+    r"(?<!!)\[[^\]\n]+\]\(\s*(?:<(?P<angle>[^>\n]*)>|(?P<bare>[^\s)]+))(?:\s[^)\n]*)?\)"
+)
 WIKILINK = re.compile(r"\[\[([^\]|#\n]+)(?:#[^\]|\n]*)?(?:\|[^\]\n]*)?\]\]")
 SCHEME = re.compile(r"^[a-zA-Z][a-zA-Z0-9+.-]*:")
 SKIP_DIRS = {".git", ".obsidian", "templates", "node_modules"}
@@ -35,10 +38,12 @@ def main(argv: list[str] | None = None) -> int:
         rel = src.relative_to(root)
         for n, line in enumerate(src.read_text(encoding="utf-8").splitlines(), 1):
             for m in MD_LINK.finditer(line):
-                dest = unquote(m.group(1).strip().split()[0].strip("<>"))
+                dest = m.group("angle") or m.group("bare")
                 if not dest or dest.startswith(("#", "//")) or SCHEME.match(dest):
                     continue
-                target = (src.parent / dest.split("#", 1)[0].split("?", 1)[0]).resolve()
+                # Encoded delimiters such as %23 belong to the filename.
+                path = unquote(dest.split("#", 1)[0].split("?", 1)[0])
+                target = (src.parent / path).resolve()
                 if not target.exists():
                     problems.append(f"{rel}:{n}: missing link target: {dest}")
             for m in WIKILINK.finditer(line):
