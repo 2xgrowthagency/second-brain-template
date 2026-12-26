@@ -2,9 +2,11 @@
 
 ## Vision
 
-DRAFT for author review. John has not yet approved this wording in his own words.
+Second Brain Template helps people and their agents capture context once, decide what needs attention at a glance, and find the answer again quickly. It provides a personal starter vault and guidance for using it. Each owner controls their private copy. A personal vision is optional.
 
-Second Brain Template helps a person keep useful context in portable Markdown that they and their chosen agents can read over time. It owns a personal starter vault and guidance for using it; each owner controls their private copy. A personal vision is an optional, opinionated practice, not a prerequisite for setup.
+### Fast triage
+
+Capture a thought without stopping to classify it. Put the decision or takeaway first, followed by the next action, owner and due date when known. Make it easy to act now, set a date to revisit it, or file for reference. Update the existing note rather than copying it. Link to permitted sources so people and agents can check the evidence without loading it on every pass.
 
 ### Portable and private by default
 
@@ -14,11 +16,11 @@ Git preserves history and Obsidian can browse the same files, without making the
 
 The source guides describe manual steps and possible integrations, not shipped or tested automation. A release may claim a hookup works only when it is runnable and verified. The librarian prompt is optional, files the existing inbox only, and is off by default; owners may deliberately configure and schedule it in their own copy. The template's workflow remains manual. Bookmark capture stays tool-neutral.
 
-### Change and authority
+### What we accept
 
-Welcome proposals that make personal setup and notes more useful. Changes to the default layout go through reviewed pull requests and preserve compatibility for existing copies. John approves and merges changes for now. A future triage crew may make a first pass and escalate uncertain calls to John through Donna; relayed approval alone is insufficient. `main` is release-ready, changes land through pull requests, and tagged releases and the changelog identify published versions. There is no staging branch.
+Welcome proposals that make personal setup and notes more useful. Changes to the default layout preserve compatibility for existing copies.
 
-A change fits when it makes personal notes more useful and portable without expanding access or breaking existing copies. Resist changes that require a vendor to read notes, put transcripts in the vault, or claim unverified integrations work.
+Favor changes that shorten the path from capture to a decision or from a question to a reliable answer. Compare the same inbox items before and after: does triage take less time, with no extra missed actions, duplicate notes or broader access? Preserve portability and keep existing copies working. Resist changes that require a vendor to read notes, put transcripts in the vault, or claim unverified integrations work.
 
 ## Roadmap
 
