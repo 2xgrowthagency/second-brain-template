@@ -2,49 +2,24 @@
 
 ## Vision
 
-DRAFT for author review.
+DRAFT for author review. John has not yet approved this wording in his own words.
 
-Second Brain Template exists so teammates can keep useful context in a form they and their agents can read over time.
-It serves teammates setting up a private brain and maintainers improving the shared starting point.
-It owns the starter vault and the guidance that makes it usable in a personal copy.
+Second Brain Template helps a person keep useful context in portable Markdown that they and their chosen agents can read over time. It owns a personal starter vault and guidance for using it; each owner controls their private copy. A personal vision is an optional, opinionated practice, not a prerequisite for setup.
 
-### Keep context portable
+### Portable and private by default
 
-The durable record is plain Markdown in Git, readable in Obsidian and usable by a new agent with permission to read it.
-Notes preserve decisions, supporting sources, and changes of mind in a form people can inspect.
-Internal links are relative to the repository so the same notes work after cloning elsewhere.
-Optional tools and views must leave the notes understandable without a specific provider, agent, or runtime.
+Git preserves history and Obsidian can browse the same files, without making the notes depend on a particular provider or agent. Keep curated summaries and decisions in the vault. Raw transcripts never enter it: authorized source transcripts belong in a separate private Meeting Corpus. Credentials, raw exports, logs, and agent state stay outside the vault. Use synthetic examples in the template.
 
-### Keep private sources separate
+### Useful, verifiable setup
 
-The personal brain and separate Meeting Corpus live in private repositories under the teammate's own account.
-The brain holds curated summaries, decisions, and action items, with pointers to eligible sources when useful.
-The corpus holds transcripts for meetings the teammate was invited to and has permission to retain.
-Each permitted pointer preserves source access and allows the reader to go deeper when needed.
-Authorize broader context reads for a dedicated context role and give focused workers only what their assignment needs.
-HR and 1:1 material stays private, and raw transcripts stay outside the brain and away from company-wide storage.
+The source guides describe manual steps and possible integrations, not shipped or tested automation. A release may claim a hookup works only when it is runnable and verified. The librarian prompt is optional, files the existing inbox only, and is off by default; owners may deliberately configure and schedule it in their own copy. The template's workflow remains manual. Bookmark capture stays tool-neutral.
 
-### Make setup verifiable
+### Change and authority
 
-A source guide names the authorized read path, the destination, and a way to verify the result on one safe item.
-Repeat pulls reuse stable source keys and saved progress so a retry leaves one copy and ordinary reads can use local context.
-Choose the history to import in bounded batches, then use incremental pulls when a persistent source runner is useful.
-The optional librarian owns filing the existing inbox, and source capture has its own authorization and setup.
+Welcome proposals that make personal setup and notes more useful. Changes to the default layout go through reviewed pull requests and preserve compatibility for existing copies. John approves and merges changes for now. A future triage crew may make a first pass and escalate uncertain calls to John through Donna; relayed approval alone is insufficient. `main` is release-ready, changes land through pull requests, and tagged releases and the changelog identify published versions. There is no staging branch.
 
-### Share durable context deliberately
+A change fits when it makes personal notes more useful and portable without expanding access or breaking existing copies. Resist changes that require a vendor to read notes, put transcripts in the vault, or claim unverified integrations work.
 
-Keep drafts and working context private while they are still personal or sensitive.
-Promote cleared decisions, procedures, overviews, and reusable lessons to the company brain through a reviewable pull request.
-Welcome teammate proposals that improve setup or note quality and can be evaluated on their effect on existing copies.
-Use synthetic example notes for teaching and retain their example status.
+## Roadmap
 
-### Scope
-
-Source accounts remain under their owners' control, and credentials, raw exports, logs, and agent state stay outside the vault.
-The shared company brain receives curated material cleared for that audience through its own repository's review path.
-The template serves as a starting point for people and their agents, with account connections and day-to-day operation owned by each copy's owner.
-The current default branch, `main`, supplies the starting files for new copies.
-Standing merge authority, approval evidence, and publishing exceptions are open for the author to settle.
-
-A change aligns when someone can verify an authorized input becomes a portable note in the right destination, a retry reuses the same record, and shared material enters through a reviewable pull request.
-A change should be resisted when it makes the vault depend on a vendor to read its notes, exposes raw or private material, broadens access without authorization, or assumes standing approval the author has yet to define.
+A future companion Meeting Corpus repository may make the separate corpus easier to set up. Shelly will open a companion issue when appropriate; the [current guide](docs/meeting-corpus-and-fathom.md) remains the starting point.

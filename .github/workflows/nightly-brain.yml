@@ -31,15 +31,3 @@ jobs:
           # PLACEHOLDER: replace with your agent CLI's non-interactive command,
           # passing it the nightly prompt from CRON.md.
           echo "Replace this line with your agent command."
-
-      - name: Commit and push if anything changed
-        run: |
-          git config user.name "brain-bot"
-          git config user.email "brain-bot@users.noreply.github.com"
-          if [ -n "$(git status --porcelain)" ]; then
-            git add -A
-            git commit -m "nightly: file inbox"
-            git push
-          else
-            echo "Nothing to commit."
-          fi

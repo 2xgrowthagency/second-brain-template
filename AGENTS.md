@@ -2,7 +2,7 @@
 
 ## Purpose
 
-This repository is {{YOUR_NAME}}'s human-readable Obsidian knowledge base at {{COMPANY}}. It stores
+This repository is {{YOUR_NAME}}'s personal, human-readable Obsidian knowledge base. It stores
 curated notes, research, plans, meeting notes, and durable reference material. Credentials, raw
 exports, private runtime files, and agent execution state belong elsewhere.
 
@@ -21,7 +21,7 @@ and link conventions.
 - Do not put client personal data (phone numbers, private addresses, financial account details) in notes.
 - Preserve history: supersede a claim (say what changed and when) instead of silently erasing it.
 - Keep internal links portable and repository-relative. No local machine paths.
-- A local file is not in the shared brain until it is committed, pushed, and confirmed remotely.
+- A local file is not in the remote brain until it is committed, pushed, and confirmed remotely.
 
 ## Where things go (the filing rule)
 

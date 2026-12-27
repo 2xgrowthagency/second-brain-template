@@ -6,6 +6,8 @@ status: active
 
 # Meeting Corpus and Fathom setup
 
+This guide describes manual steps and possible integrations; no automated source hookup is included or verified in this release.
+
 Keep two private repositories under your own GitHub account, outside the company organization. Your second brain holds summaries, decisions, and follow-up actions. Your separate Meeting Corpus holds the underlying transcripts you have permission to retain. Start in the second brain and open the transcript only when you need the source. [Create a repository from a GitHub template](https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-repository-from-a-template).
 
 ## Set up the personal Meeting Corpus
@@ -15,7 +17,7 @@ Keep two private repositories under your own GitHub account, outside the company
 3. Fetch meeting metadata with `GET /external/v1/meetings` on `api.fathom.ai` and select the eligible `recording_id`. Fetch that transcript with `GET /external/v1/recordings/{recording_id}/transcript`. For an approved OAuth connector, use its recordings read method for the transcript. Keep one file such as `transcripts/2000/fathom-example-001.md`, keyed by recording ID. Use the recording year consistently and retain the original transcript text, speaker labels, and timestamps where permitted. Leave other response fields, raw API envelopes, and recordings out of the corpus. [List meetings](https://developers.fathom.ai/api-reference/meetings/list-meetings), [Get transcript](https://developers.fathom.ai/api-reference/recordings/get-transcript).
 4. If API access is unavailable, open an eligible call in Fathom and use **Copy Transcript** if your access permits it. Save directly into the private corpus. Prefer the recording ID and use the signed-in recording URL as a private lookup key when the ID is unavailable. Match that key to the same file if you add the ID later. If copying is unavailable, keep the permitted recording pointer in the summary and leave the corpus pointer empty. [Copy a Fathom transcript](https://help.fathom.video/en/articles/296000).
 
-Each personal corpus reflects the meetings that person was invited to and may retain. Keep HR, 1:1s, and other sensitive meetings out of shared repositories. If you are authorized to retain them, keep them in an owner-only location. The team shares cleared durable notes through the company brain, with no company-wide transcript corpus.
+Each personal corpus reflects the meetings that person was invited to and may retain. Keep HR, 1:1s, and other sensitive meetings out of shared repositories. If you are authorized to retain them, keep them in an owner-only location. Never put raw transcripts in the vault.
 
 ## Backfill once, then pull incrementally
 
@@ -35,4 +37,4 @@ Each personal corpus reflects the meetings that person was invited to and may re
 
 Grant corpus access only where the role needs it. A dedicated context agent may use the personal brain and corpus within existing permissions. Give focused workers the cleared notes or excerpts they need for their assignment.
 
-To promote a durable SOP, client overview, decision, or reusable lesson, review a cleared excerpt and send it to the company brain by PR. Leave personal notes, transcripts, and private source pointers in their original access scope. See [organization and maintenance](second-brain-organization.md).
+Keep personal notes, transcripts, and private source pointers within their intended access scope. See [organization and maintenance](second-brain-organization.md).
