@@ -6,6 +6,7 @@ Run from the repository root:
 
 ```sh
 python3 scripts/check_links.py
+python3 tests/test_check_links.py -v
 bash tests/test_structure.sh
 python3 scripts/scan_private_data.py
 git diff --check
