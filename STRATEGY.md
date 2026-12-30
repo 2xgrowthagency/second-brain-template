@@ -1,26 +1,77 @@
 # Strategy
 
 ## Vision
+<!-- vision: author-approved 2026-12-30 -->
 
-Second Brain Template helps people and their agents capture context once, decide what needs attention at a glance, and find the answer again quickly. It provides a personal starter vault and guidance for using it. Each owner controls their private copy. A personal vision is optional.
+Second Brain Template is the open-source edition of Big Brain, based on the system we build and use ourselves.
+Anyone can set up, use and maintain a private copy for free.
+It exists so that people and their agents can capture context once, see what needs attention and find a reliable answer later.
+It owns exactly one thing: the starter vault and the guidance to run it yourself.
 
-### Fast triage
+### Capture first, file without getting in the way
 
-Capture a thought without stopping to classify it. Put the decision or takeaway first, followed by the next action, owner and due date when known. Make it easy to act now, set a date to revisit it, or file for reference. Update the existing note rather than copying it. Link to permitted sources so people and agents can check the evidence without loading it on every pass.
+A thought can go into the inbox before its owner knows where it belongs.
+A useful note leads with the decision or takeaway, followed by the next action, owner and due date when known.
+The reader can act now, set a date to revisit it or keep it for reference.
 
-### Portable and private by default
+One ambiguous note does not hold up the rest of the inbox.
+When it matters to two projects, each project gets a short explanation of why it matters there and a link to the same note.
+The agent asks for clarification only where the answer changes what to do.
+It prunes distracting references as their relevance becomes clear, without making the owner sort every link by hand.
 
-Git preserves history and Obsidian can browse the same files, without making the notes depend on a particular provider or agent. Keep curated summaries and decisions in the vault. Raw transcripts never enter it: authorized source transcripts belong in a separate private Meeting Corpus. Credentials, raw exports, logs, and agent state stay outside the vault. Use synthetic examples in the template.
+### Show everything that needs attention
 
-### Useful, verifiable setup
+Before answering what needs attention now, the agent checks for new notes since the last filing, even when that takes longer.
+If it cannot check, it says what it missed and when it last checked.
+The Today view puts priorities first and shows every open action and unresolved question, not just a shortlist.
+Each item leads back to its note so the owner can catch a mistaken ranking.
 
-The source guides describe manual steps and possible integrations, not shipped or tested automation. A release may claim a hookup works only when it is runnable and verified. The librarian prompt is optional, files the existing inbox only, and is off by default; owners may deliberately configure and schedule it in their own copy. The template's workflow remains manual. Bookmark capture stays tool-neutral.
+A tentative date gives the owner an early reminder without turning a target into a deadline.
+The distinction stays visible wherever the date appears.
 
-### What we accept
+### Keep one source and show what changed
 
-Welcome proposals that make personal setup and notes more useful. Changes to the default layout preserve compatibility for existing copies.
+A reader starts with the answer and follows the evidence when needed.
+When one article informs two decisions, both notes link to one source note so a correction reaches both.
+Saving the same meeting again updates its note without reopening completed work.
 
-Favor changes that shorten the path from capture to a decision or from a question to a reliable answer. Compare the same inbox items before and after: does triage take less time, with no extra missed actions, duplicate notes or broader access? Preserve portability and keep existing copies working. Resist changes that require a vendor to read notes, put transcripts in the vault, or claim unverified integrations work.
+When records disagree, the note leads with the possible reversal and shows what each record said and when.
+The later account carries more weight, but it may reflect a lapse in memory rather than a change of mind.
+Until the discrepancy is resolved, the reader can see what remains uncertain.
+A confirmed change replaces the current answer without erasing its history.
+
+### Make it easy to switch agents
+
+Plain Markdown carries the meaning, Git keeps the history and Obsidian is one way to browse the notes.
+Links between notes survive a move, including links to filenames with spaces.
+The template supports search methods that different agents can share, not a separate index to maintain for each agent.
+A new agent with the same permissions can pick up unfinished work without the previous chat or a particular vendor’s tools.
+
+The owner decides who can read each source.
+A link grants no additional access, and an agent gets only the context it needs for its assignment.
+The vault holds curated summaries and decisions, never raw transcripts.
+Authorized transcripts belong in a separate private Meeting Corpus.
+Credentials, raw exports, logs and agent state stay outside the vault.
+
+### Make the first useful note easy
+
+An owner can start without connecting accounts, choosing a bookmark tool or writing a personal vision.
+The current source guides describe manual steps and possible integrations, not working connections.
+A tested, optional importer belongs in the starter when it makes first use easier and leaves the manual route intact.
+Before calling it supported, verify that one authorized item reaches the right note and a second run creates no duplicate.
+
+The owner chooses which sources to connect.
+The optional librarian files notes already in the inbox and never pulls from external accounts.
+Scheduled filing is off by default.
+
+### Scope
+
+The template is not a hosted service, a shared company archive or a transcript store.
+Examples are synthetic, and changes to the default layout go through review and keep existing copies working.
+
+A change aligns when it simplifies setup, shortens the path to a sound decision or makes an answer easier to verify.
+Compare the same inbox before and after: can the owner decide quickly and a different agent still find every open item and its evidence?
+A change should be resisted when it hides work, presents stale information as current, creates competing records, expands access or locks the owner into one ecosystem.
 
 ## Roadmap
 
