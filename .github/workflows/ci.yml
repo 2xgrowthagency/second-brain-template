@@ -16,6 +16,7 @@ jobs:
         with:
           python-version: '3.12'
       - run: python3 scripts/check_links.py
+      - run: python3 tests/test_check_links.py -v
       - run: bash tests/test_structure.sh
       - run: python3 scripts/scan_private_data.py
       - run: git diff --check

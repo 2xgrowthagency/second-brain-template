@@ -2,7 +2,7 @@
 
 Before publishing a change, review the diff and current files; use only synthetic examples.
 
-- [ ] Run `python3 scripts/check_links.py`, `bash tests/test_structure.sh`, `python3 scripts/scan_private_data.py`, and `git diff --check`.
+- [ ] Run `python3 scripts/check_links.py`, `python3 tests/test_check_links.py -v`, `bash tests/test_structure.sh`, `python3 scripts/scan_private_data.py`, and `git diff --check`.
 - [ ] Review scan findings and manually inspect for secrets, private personal data, transcripts, raw exports, and sensitive paths. The scan is pattern-based and does not prove absence; inspect history and non-text files separately.
 - [ ] Check setup instructions with a fresh private personal copy and confirm release claims against runnable, tested behavior.
 - [ ] Review layout compatibility, license and third-party notices, changelog, and registered continuous integration checks.
