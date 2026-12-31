@@ -16,4 +16,4 @@ You need Git, Python 3, Bash, a GitHub account, and optionally Obsidian or a cod
 
 `Home.md` is the entry point; `work/`, `research/`, `plans/`, `knowledge/`, `profile/`, and `inbox/` hold your notes. `templates/` provides note starters. `AGENTS.md` gives agents the filing rules; `scripts/` and `tests/` check the vault. Examples marked `status: example` are synthetic.
 
-Keep credentials, raw exports, transcripts, and private personal details out of notes. Review [security guidance](SECURITY.md) before sharing. The [draft vision](STRATEGY.md#vision) describes the template's direction. See [contributing](CONTRIBUTING.md), [license](LICENSE), and [third-party notice](NOTICE.md).
+Keep credentials, raw exports, transcripts, and private personal details out of notes. Review [security guidance](SECURITY.md) before sharing. The [vision](STRATEGY.md#vision) describes the template's direction. See [contributing](CONTRIBUTING.md), [license](LICENSE), and [third-party notice](NOTICE.md).
